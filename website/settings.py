@@ -27,9 +27,10 @@ SECRET_KEY = 'django-insecure-6imq6ed%ijqavxmbv&)bijig_ky!-jel(@qpnve@6d8&=_lx*1
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.environ.get('DEBUG', 'False') == 'True'
-
+# filepath: c:\Users\Administrator\Desktop\django\venv\website\website\settings.py
 ALLOWED_HOSTS = os.environ.get('ALLOWED_HOSTS', '').split(',')
-
+ALLOWED_HOSTS = [host.strip() for host in ALLOWED_HOSTS if host.strip()]
+# ...existing code...
 
 # Application definition
 
